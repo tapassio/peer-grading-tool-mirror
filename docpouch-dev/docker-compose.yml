@@ -19,8 +19,17 @@ services:
       - MEMORY_ONLY=false
       # Origins that may call the DocPouch API from the browser.
       - ALLOWED_ORIGINS=http://localhost:4200
+      # dev-up.mjs / setup-local.mjs insert `OIDC_AUTO_CONSENT_CLIENTS=<id>`
+      # below the issuer at runtime (the client id comes from dynamic
+      # registration and is checkout-specific); it skips DocPouch's consent
+      # screen for the PGT client.
       # OIDC issuer as seen by the PGT backend.
       - OIDC_ISSUER=http://localhost:3033
+      # Stable dev secrets: without them DocPouch picks a random key per
+      # process, so OIDC interactions/sessions break on every container
+      # restart. Never use these values in production.
+      - JWT_SECRET=dev-only-pgt-jwt-secret-3f9a2c7e1b4d8a6f0c5e2d9b7a1f4c8e
+      - OIDC_COOKIE_KEY=dev-only-pgt-oidc-cookie-key-8b2d5f1a7c3e9d0b6a4f2e8c1d7b3a5f
       # Enables dynamic client registration (POST /oidc/reg).
       - OIDC_REGISTRATION_TOKEN=peer-grading-dev-token-123
       # Initial super-admin password (development only, min. 8 characters).
