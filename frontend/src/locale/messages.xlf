@@ -63,13 +63,13 @@
         <source>Ergebnisse an Teilnehmer senden</source>
       </trans-unit>
       <trans-unit id="7513868734558781432" datatype="html">
-        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wirklich beginnen und allen Teilnehmern die Einladungs-Mails zusenden?</source>
+        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wirklich beginnen und allen Teilnehmern die Einladungs-Mails zusenden?</source>
       </trans-unit>
       <trans-unit id="8970769016607182045" datatype="html">
         <source>Senden</source>
       </trans-unit>
       <trans-unit id="4671522202255003440" datatype="html">
-        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; erfolgreich begonnen.</source>
+        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; erfolgreich begonnen.</source>
       </trans-unit>
       <trans-unit id="226657693733047849" datatype="html">
         <source>Anzahl gesendete Mails: Teilnehmer: <x id="PH" equiv-text="mailsSent.peerMailsSent"/>; Admins: <x id="PH_1" equiv-text="mailsSent.adminMailsSent"/>.</source>
@@ -81,28 +81,28 @@
         <source>Fehlermeldung: <x id="PH" equiv-text="error.message"/></source>
       </trans-unit>
       <trans-unit id="5291131217127643398" datatype="html">
-        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wirklich beenden? Ausstehende Gradings können nicht mehr eingetragen werden.</source>
+        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wirklich beenden? Ausstehende Gradings können nicht mehr eingetragen werden.</source>
       </trans-unit>
       <trans-unit id="1398340068808580123" datatype="html">
-        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; erfolgreich beendet.</source>
+        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; erfolgreich beendet.</source>
       </trans-unit>
       <trans-unit id="4593404792107765023" datatype="html">
         <source>Kampagne konnte nicht beendet werden.</source>
       </trans-unit>
       <trans-unit id="2339859518729013169" datatype="html">
-        <source>Möchten Sie die Ergebnismails der Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wirklich senden?</source>
+        <source>Möchten Sie die Ergebnismails der Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wirklich senden?</source>
       </trans-unit>
       <trans-unit id="276805941644554846" datatype="html">
-        <source>Ergebnismails der Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; erfolgreich gesendet.</source>
+        <source>Ergebnismails der Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; erfolgreich gesendet.</source>
       </trans-unit>
       <trans-unit id="4549376042101674054" datatype="html">
         <source>Mails konnten nicht gesendet werden.</source>
       </trans-unit>
       <trans-unit id="2267942452207719526" datatype="html">
-        <source>Möchten Sie den Peers mit ausstehenden Gradings der Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; eine Erinnerungsmail zusenden?</source>
+        <source>Möchten Sie den Peers mit ausstehenden Gradings der Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; eine Erinnerungsmail zusenden?</source>
       </trans-unit>
       <trans-unit id="2966694173534104991" datatype="html">
-        <source>Erinnerungsmails der Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; erfolgreich gesendet.</source>
+        <source>Erinnerungsmails der Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; erfolgreich gesendet.</source>
       </trans-unit>
       <trans-unit id="8236155416982798746" datatype="html">
         <source>Bei noch nicht begonnenen Kampagnen können keine Erinnerungsnachrichten gesendet werden.</source>
@@ -126,13 +126,13 @@
         <source>Abschlussmails erneut senden</source>
       </trans-unit>
       <trans-unit id="532967875486468055" datatype="html">
-        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wirklich löschen?</source>
+        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wirklich löschen?</source>
       </trans-unit>
       <trans-unit id="1015292043830113993" datatype="html">
-        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wurde gelöscht</source>
+        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wurde gelöscht</source>
       </trans-unit>
       <trans-unit id="6284578965922177415" datatype="html">
-        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; konnte nicht gelöscht werden.</source>
+        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; konnte nicht gelöscht werden.</source>
       </trans-unit>
       <trans-unit id="6173326813998787548" datatype="html">
         <source>Kampagne konnte nicht exportiert werden.</source>
@@ -171,7 +171,7 @@
         <source>Gewichtung</source>
       </trans-unit>
       <trans-unit id="550878102049006704" datatype="html">
-        <source>Übersicht über Gruppe <x id="INTERPOLATION" equiv-text="{{ group.number }}"/></source>
+        <source>Übersicht über Gruppe <x id="INTERPOLATION" equiv-text="{{ group().number }}"/></source>
       </trans-unit>
       <trans-unit id="1435949458210452789" datatype="html">
         <source>Grading an</source>
@@ -205,6 +205,9 @@
       </trans-unit>
       <trans-unit id="6944781272616426285" datatype="html">
         <source>Mittelwert der Fremddurchschnitte.</source>
+      </trans-unit>
+      <trans-unit id="8475313607050454099" datatype="html">
+        <source>Auswertungen und Kennzahlen zu Ihren Kampagnen.</source>
       </trans-unit>
       <trans-unit id="1617905667360014448" datatype="html">
         <source>Peers mit ausstehenden Gradings</source>
@@ -414,10 +417,10 @@
         <source>Feld darf nicht leer sein.</source>
       </trans-unit>
       <trans-unit id="8881629026941611750" datatype="html">
-        <source>Der Wert muss mindestens <x id="INTERPOLATION" equiv-text="{{ control.errors[&quot;min&quot;].min }}"/> sein.</source>
+        <source>Der Wert muss mindestens <x id="INTERPOLATION" equiv-text="{{ control().errors[&quot;min&quot;].min }}"/> sein.</source>
       </trans-unit>
       <trans-unit id="5639772534982645997" datatype="html">
-        <source>Mindestens <x id="INTERPOLATION" equiv-text="{{ control.errors[&quot;minlength&quot;].requiredLength }}"/> Zeichen.</source>
+        <source>Mindestens <x id="INTERPOLATION" equiv-text="{{ control().errors[&quot;minlength&quot;].requiredLength }}"/> Zeichen.</source>
       </trans-unit>
       <trans-unit id="2536281828397564786" datatype="html">
         <source>Ungültige E-Mail-Adresse.</source>
@@ -495,16 +498,19 @@
         <source>Die Gradings und der Kommentar können nach dem Senden nicht mehr bearbeitet werden.</source>
       </trans-unit>
       <trans-unit id="1777246261358354763" datatype="html">
-        <source>Kommentar an Dozent/Dozentin <x id="INTERPOLATION" equiv-text="{{ toUser.firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser.lastName }}"/></source>
+        <source>Kommentar an Dozent/Dozentin <x id="INTERPOLATION" equiv-text="{{ toUser().firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser().lastName }}"/></source>
       </trans-unit>
       <trans-unit id="180148206852383866" datatype="html">
-        <source>Kommentar an <x id="INTERPOLATION" equiv-text="{{ toUser.firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser.lastName }}"/></source>
+        <source>Kommentar an <x id="INTERPOLATION" equiv-text="{{ toUser().firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser().lastName }}"/></source>
       </trans-unit>
       <trans-unit id="3645275540502020746" datatype="html">
         <source>Gruppennummer</source>
       </trans-unit>
       <trans-unit id="3425036242098849762" datatype="html">
         <source>Gruppengrösse</source>
+      </trans-unit>
+      <trans-unit id="3435635041329920853" datatype="html">
+        <source>Administratoren ansehen und neue hinzufügen.</source>
       </trans-unit>
       <trans-unit id="2271541723486916201" datatype="html">
         <source>Kampagnenzeitraum</source>
@@ -569,8 +575,14 @@
       <trans-unit id="3367592830654824806" datatype="html">
         <source>E-Mail wiederholen</source>
       </trans-unit>
+      <trans-unit id="3370086130663905987" datatype="html">
+        <source>Alle Kampagnen ansehen und neue anlegen.</source>
+      </trans-unit>
       <trans-unit id="8275249718945260785" datatype="html">
         <source>Daten gesendet. Sie sollten eine E-Mail erhalten.</source>
+      </trans-unit>
+      <trans-unit id="7181984314058999225" datatype="html">
+        <source>Ihre Kontodaten und Einstellungen bearbeiten.</source>
       </trans-unit>
       <trans-unit id="9175670018185396326" datatype="html">
         <source>Fehler</source>
@@ -600,7 +612,7 @@
         <source>Hinweis: Die Gruppen wurden beginnend mit Nr. 1 fortlaufend neu nummeriert.</source>
       </trans-unit>
       <trans-unit id="1731589593378340862" datatype="html">
-        <source>Der eingegebene Kommentar ist sowohl für Dozierende, als auch für <x id="PH" equiv-text="this.toUser.firstName"/> <x id="PH_1" equiv-text="this.toUser.lastName"/> sichtbar.</source>
+        <source>Der eingegebene Kommentar ist sowohl für Dozierende, als auch für <x id="PH" equiv-text="this.toUser().firstName"/> <x id="PH_1" equiv-text="this.toUser().lastName"/> sichtbar.</source>
       </trans-unit>
       <trans-unit id="2285020234888244971" datatype="html">
         <source>Der eingegebene Kommentar ist nur für Dozierende sichtbar.</source>

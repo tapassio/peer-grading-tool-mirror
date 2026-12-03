@@ -87,16 +87,16 @@
         <target state="translated">send results to participants</target>
       </trans-unit>
       <trans-unit id="7513868734558781432" datatype="html">
-        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wirklich beginnen und allen Teilnehmern die Einladungs-Mails zusenden?</source>
-        <target state="translated">do you really want to start the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; and send the invitation e-mails to all participants?</target>
+        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wirklich beginnen und allen Teilnehmern die Einladungs-Mails zusenden?</source>
+        <target state="new">do you really want to start the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; and send the invitation e-mails to all participants?</target>
       </trans-unit>
       <trans-unit id="8970769016607182045" datatype="html">
         <source>Senden</source>
         <target state="translated">Submit</target>
       </trans-unit>
       <trans-unit id="4671522202255003440" datatype="html">
-        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; erfolgreich begonnen.</source>
-        <target state="translated">campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; started successfully.</target>
+        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; erfolgreich begonnen.</source>
+        <target state="new">campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; started successfully.</target>
       </trans-unit>
       <trans-unit id="226657693733047849" datatype="html">
         <source>Anzahl gesendete Mails: Teilnehmer: <x id="PH" equiv-text="mailsSent.peerMailsSent"/>; Admins: <x id="PH_1" equiv-text="mailsSent.adminMailsSent"/>.</source>
@@ -111,36 +111,36 @@
         <target state="translated">error message: <x id="PH" equiv-text="error.message"/></target>
       </trans-unit>
       <trans-unit id="5291131217127643398" datatype="html">
-        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wirklich beenden? Ausstehende Gradings können nicht mehr eingetragen werden.</source>
-        <target state="translated">do you really want to end the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot;? Defaulting gradings can then no longer be submitted.</target>
+        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wirklich beenden? Ausstehende Gradings können nicht mehr eingetragen werden.</source>
+        <target state="new">do you really want to end the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot;? Defaulting gradings can then no longer be submitted.</target>
       </trans-unit>
       <trans-unit id="1398340068808580123" datatype="html">
-        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; erfolgreich beendet.</source>
-        <target state="translated">campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; successfully completed.</target>
+        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; erfolgreich beendet.</source>
+        <target state="new">campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; successfully completed.</target>
       </trans-unit>
       <trans-unit id="4593404792107765023" datatype="html">
         <source>Kampagne konnte nicht beendet werden.</source>
         <target state="translated">campaign could not be completed.</target>
       </trans-unit>
       <trans-unit id="2339859518729013169" datatype="html">
-        <source>Möchten Sie die Ergebnismails der Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wirklich senden?</source>
-        <target state="translated">do you really want to send the result e-mails of the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot;?</target>
+        <source>Möchten Sie die Ergebnismails der Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wirklich senden?</source>
+        <target state="new">do you really want to send the result e-mails of the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot;?</target>
       </trans-unit>
       <trans-unit id="276805941644554846" datatype="html">
-        <source>Ergebnismails der Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; erfolgreich gesendet.</source>
-        <target state="translated">result e-mails of the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; successfully sent.</target>
+        <source>Ergebnismails der Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; erfolgreich gesendet.</source>
+        <target state="new">result e-mails of the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; successfully sent.</target>
       </trans-unit>
       <trans-unit id="4549376042101674054" datatype="html">
         <source>Mails konnten nicht gesendet werden.</source>
         <target state="translated">e-mails could not be sent.</target>
       </trans-unit>
       <trans-unit id="2267942452207719526" datatype="html">
-        <source>Möchten Sie den Peers mit ausstehenden Gradings der Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; eine Erinnerungsmail zusenden?</source>
-        <target state="translated">would you like to send a reminder e-mail to the peers with pending gradings of the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot;?</target>
+        <source>Möchten Sie den Peers mit ausstehenden Gradings der Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; eine Erinnerungsmail zusenden?</source>
+        <target state="new">would you like to send a reminder e-mail to the peers with pending gradings of the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot;?</target>
       </trans-unit>
       <trans-unit id="2966694173534104991" datatype="html">
-        <source>Erinnerungsmails der Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; erfolgreich gesendet.</source>
-        <target state="translated">reminder e-mails of the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; successfully sent.</target>
+        <source>Erinnerungsmails der Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; erfolgreich gesendet.</source>
+        <target state="new">reminder e-mails of the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; successfully sent.</target>
       </trans-unit>
       <trans-unit id="8236155416982798746" datatype="html">
         <source>Bei noch nicht begonnenen Kampagnen können keine Erinnerungsnachrichten gesendet werden.</source>
@@ -171,16 +171,16 @@
         <target state="translated">resend closing mails</target>
       </trans-unit>
       <trans-unit id="532967875486468055" datatype="html">
-        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wirklich löschen?</source>
-        <target state="translated">do you really want to delete the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot;?</target>
+        <source>Möchten Sie die Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wirklich löschen?</source>
+        <target state="new">do you really want to delete the campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot;?</target>
       </trans-unit>
       <trans-unit id="1015292043830113993" datatype="html">
-        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; wurde gelöscht</source>
-        <target state="translated">campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; was deleted</target>
+        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; wurde gelöscht</source>
+        <target state="new">campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; was deleted</target>
       </trans-unit>
       <trans-unit id="6284578965922177415" datatype="html">
-        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; konnte nicht gelöscht werden.</source>
-        <target state="translated">campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; could not be deleted.</target>
+        <source>Kampagne &quot;<x id="PH" equiv-text="this.campaign().name"/>&quot; konnte nicht gelöscht werden.</source>
+        <target state="new">campaign &quot;<x id="PH" equiv-text="this.campaign.name"/>&quot; could not be deleted.</target>
       </trans-unit>
       <trans-unit id="6173326813998787548" datatype="html">
         <source>Kampagne konnte nicht exportiert werden.</source>
@@ -231,8 +231,8 @@
         <target state="translated">weighting</target>
       </trans-unit>
       <trans-unit id="550878102049006704" datatype="html">
-        <source>Übersicht über Gruppe <x id="INTERPOLATION" equiv-text="{{ group.number }}"/></source>
-        <target state="translated">overview of group <x id="INTERPOLATION" equiv-text="{{ group.number }}"/></target>
+        <source>Übersicht über Gruppe <x id="INTERPOLATION" equiv-text="{{ group().number }}"/></source>
+        <target state="new">overview of group <x id="INTERPOLATION" equiv-text="{{ group.number }}"/></target>
       </trans-unit>
       <trans-unit id="1435949458210452789" datatype="html">
         <source>Grading an</source>
@@ -277,6 +277,10 @@
       <trans-unit id="6944781272616426285" datatype="html">
         <source>Mittelwert der Fremddurchschnitte.</source>
         <target state="translated">mean value of peer grading averages</target>
+      </trans-unit>
+      <trans-unit id="8475313607050454099" datatype="html">
+        <source>Auswertungen und Kennzahlen zu Ihren Kampagnen.</source>
+        <target state="translated">Evaluations and key figures for your campaigns.</target>
       </trans-unit>
       <trans-unit id="1617905667360014448" datatype="html">
         <source>Peers mit ausstehenden Gradings</source>
@@ -551,12 +555,12 @@
         <target state="translated">field must not be empty.</target>
       </trans-unit>
       <trans-unit id="8881629026941611750" datatype="html">
-        <source>Der Wert muss mindestens <x id="INTERPOLATION" equiv-text="{{ control.errors[&quot;min&quot;].min }}"/> sein.</source>
-        <target state="translated">the value must be at least <x id="INTERPOLATION" equiv-text="{{ control.errors[&quot;min&quot;].min }}"/>.</target>
+        <source>Der Wert muss mindestens <x id="INTERPOLATION" equiv-text="{{ control().errors[&quot;min&quot;].min }}"/> sein.</source>
+        <target state="new">the value must be at least <x id="INTERPOLATION" equiv-text="{{ control.errors[&quot;min&quot;].min }}"/>.</target>
       </trans-unit>
       <trans-unit id="5639772534982645997" datatype="html">
-        <source>Mindestens <x id="INTERPOLATION" equiv-text="{{ control.errors[&quot;minlength&quot;].requiredLength }}"/> Zeichen.</source>
-        <target state="translated">at least <x id="INTERPOLATION" equiv-text="{{ control.errors[&quot;minlength&quot;].requiredLength }}"/> characters.</target>
+        <source>Mindestens <x id="INTERPOLATION" equiv-text="{{ control().errors[&quot;minlength&quot;].requiredLength }}"/> Zeichen.</source>
+        <target state="new">at least <x id="INTERPOLATION" equiv-text="{{ control.errors[&quot;minlength&quot;].requiredLength }}"/> characters.</target>
       </trans-unit>
       <trans-unit id="2536281828397564786" datatype="html">
         <source>Ungültige E-Mail-Adresse.</source>
@@ -659,12 +663,12 @@
         <target state="translated">the gradings and the comment cannot be edited after sending.</target>
       </trans-unit>
       <trans-unit id="1777246261358354763" datatype="html">
-        <source>Kommentar an Dozent/Dozentin <x id="INTERPOLATION" equiv-text="{{ toUser.firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser.lastName }}"/></source>
-        <target state="translated">comment for lecturer <x id="INTERPOLATION" equiv-text="{{ toUser.firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser.lastName }}"/></target>
+        <source>Kommentar an Dozent/Dozentin <x id="INTERPOLATION" equiv-text="{{ toUser().firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser().lastName }}"/></source>
+        <target state="new">comment for lecturer <x id="INTERPOLATION" equiv-text="{{ toUser.firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser.lastName }}"/></target>
       </trans-unit>
       <trans-unit id="180148206852383866" datatype="html">
-        <source>Kommentar an <x id="INTERPOLATION" equiv-text="{{ toUser.firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser.lastName }}"/></source>
-        <target state="translated">comment for <x id="INTERPOLATION" equiv-text="{{ toUser.firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser.lastName }}"/></target>
+        <source>Kommentar an <x id="INTERPOLATION" equiv-text="{{ toUser().firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser().lastName }}"/></source>
+        <target state="new">comment for <x id="INTERPOLATION" equiv-text="{{ toUser.firstName }}"/> <x id="INTERPOLATION_1" equiv-text="{{ toUser.lastName }}"/></target>
       </trans-unit>
       <trans-unit id="3645275540502020746" datatype="html">
         <source>Gruppennummer</source>
@@ -673,6 +677,10 @@
       <trans-unit id="3425036242098849762" datatype="html">
         <source>Gruppengrösse</source>
         <target state="translated">group size</target>
+      </trans-unit>
+      <trans-unit id="3435635041329920853" datatype="html">
+        <source>Administratoren ansehen und neue hinzufügen.</source>
+        <target state="translated">View administrators and add new ones.</target>
       </trans-unit>
       <trans-unit id="2271541723486916201" datatype="html">
         <source>Kampagnenzeitraum</source>
@@ -758,9 +766,17 @@
         <source>E-Mail wiederholen</source>
         <target state="translated">repeat e-mail</target>
       </trans-unit>
+      <trans-unit id="3370086130663905987" datatype="html">
+        <source>Alle Kampagnen ansehen und neue anlegen.</source>
+        <target state="translated">View all campaigns and create new ones.</target>
+      </trans-unit>
       <trans-unit id="8275249718945260785" datatype="html">
         <source>Daten gesendet. Sie sollten eine E-Mail erhalten.</source>
         <target state="translated">data sent. you should receive an e-mail soon.</target>
+      </trans-unit>
+      <trans-unit id="7181984314058999225" datatype="html">
+        <source>Ihre Kontodaten und Einstellungen bearbeiten.</source>
+        <target state="translated">Edit your account details and settings.</target>
       </trans-unit>
       <trans-unit id="9175670018185396326" datatype="html">
         <source>Fehler</source>
@@ -803,8 +819,8 @@
         <target state="translated">The comment entered is only visible to lecturers.</target>
       </trans-unit>
       <trans-unit id="1731589593378340862" datatype="html">
-        <source>Der eingegebene Kommentar ist sowohl für Dozierende, als auch für <x id="PH" equiv-text="this.toUser.firstName"/> <x id="PH_1" equiv-text="this.toUser.lastName"/> sichtbar.</source>
-        <target state="translated">The comment entered is visible to both lecturers and <x id="PH" equiv-text="this.toUser.firstName"/> <x id="PH_1" equiv-text="this.toUser.lastName"/>.</target>
+        <source>Der eingegebene Kommentar ist sowohl für Dozierende, als auch für <x id="PH" equiv-text="this.toUser().firstName"/> <x id="PH_1" equiv-text="this.toUser().lastName"/> sichtbar.</source>
+        <target state="new">The comment entered is visible to both lecturers and <x id="PH" equiv-text="this.toUser.firstName"/> <x id="PH_1" equiv-text="this.toUser.lastName"/>.</target>
       </trans-unit>
       <trans-unit id="7375687917005266394" datatype="html">
         <source>P2P Kommentare erlaubt</source>
@@ -1176,7 +1192,7 @@
       </trans-unit>
       <trans-unit id="8094888557115283603" datatype="html">
         <source> Abweichung = Fremdbewertung einer Person minus Gruppenschnitt, gerundet wie in der Kampagne eingestellt (Standard: halbe Noten), gleich wie in der Auswertung für die Studierenden. Positiv: besser bewertet als der Schnitt der Gruppe. </source>
-        <target state="translated"> Deviation = a person's peer rating minus the group average, rounded as set in the campaign (default: half grades), the same as in the students' results. Positive: rated better than the group average. </target>
+        <target state="translated"> Deviation = a person&apos;s peer rating minus the group average, rounded as set in the campaign (default: half grades), the same as in the students&apos; results. Positive: rated better than the group average. </target>
       </trans-unit>
       <trans-unit id="3555725377377753556" datatype="html">
         <source> Jede Person zählt einmal: Fremdbewertung minus Gruppenschnitt, in halben Schritten (bei feinerer Rundung in Viertelschritten). Rot: unter dem Schnitt der Gruppe, grün: darüber. </source>
