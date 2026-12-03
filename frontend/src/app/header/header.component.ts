@@ -1,6 +1,7 @@
 import { Component, DestroyRef, OnInit, inject, ChangeDetectionStrategy, signal, computed } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterLink, RouterLinkActive } from '@angular/router';
+import { MatTooltip } from '@angular/material/tooltip';
 import { filter } from 'rxjs';
 import { environment } from '../../environments/environment';
 import { Campaign, User, UserRole } from '../interfaces';
@@ -23,7 +24,7 @@ import { LanguageSwitchComponent } from '../language-switch/language-switch.comp
     templateUrl: './header.component.html',
     styleUrls: ['./header.component.css'],
     changeDetection: ChangeDetectionStrategy.OnPush,
-    imports: [RouterLink, RouterLinkActive, LanguageSwitchComponent]
+    imports: [RouterLink, RouterLinkActive, LanguageSwitchComponent, MatTooltip]
 })
 export class HeaderComponent implements OnInit {
   router = inject(Router);

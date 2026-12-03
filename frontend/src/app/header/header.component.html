@@ -24,17 +24,37 @@
       class="tc-btn"
       routerLink="/admin-dashboard"
       routerLinkActive="active"
+      matTooltip="Alle Kampagnen ansehen und neue anlegen."
+      i18n-matTooltip
       i18n
       >Kampagnen</a
     >
-    <a class="tc-btn" routerLink="/statistics" routerLinkActive="active" i18n
+    <a
+      class="tc-btn"
+      routerLink="/statistics"
+      routerLinkActive="active"
+      matTooltip="Auswertungen und Kennzahlen zu Ihren Kampagnen."
+      i18n-matTooltip
+      i18n
       >Statistik</a
     >
-    <a class="tc-btn" routerLink="/profile" routerLinkActive="active" i18n
+    <a
+      class="tc-btn"
+      routerLink="/profile"
+      routerLinkActive="active"
+      matTooltip="Ihre Kontodaten und Einstellungen bearbeiten."
+      i18n-matTooltip
+      i18n
       >Profil</a
     >
     } @if (user()?.roles?.includes(UserRole.SUPER)) {
-    <a class="tc-btn" routerLink="/user-list" routerLinkActive="active" i18n
+    <a
+      class="tc-btn"
+      routerLink="/user-list"
+      routerLinkActive="active"
+      matTooltip="Administratoren ansehen und neue hinzufügen."
+      i18n-matTooltip
+      i18n
       >Admins</a
     >
     }
