@@ -23,7 +23,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { execSync } from 'node:child_process';
+import { ensureAutoConsent } from './auto-consent.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repoRoot = join(here, '..');
@@ -270,26 +270,11 @@ async function ensureOidcClient() {
  * restarts the container, so subsequent logins skip the consent prompt.
  * Idempotent: a no-op when the value already matches.
  */
-async function ensureAutoConsent(client) {
+async function ensureAutoConsentAndWait(client) {
   if (!client?.client_id) return;
-  const composeFile = join(here, 'docker-compose.yml');
-  const desired = `      - OIDC_AUTO_CONSENT_CLIENTS=${client.client_id}`;
-  const current = readFileSync(composeFile, 'utf8');
-  const re = /^[ \t]*-[ \t]*OIDC_AUTO_CONSENT_CLIENTS=.*$/m;
-  const next = re.test(current)
-    ? current.replace(re, desired)
-    : current.replace(/^([ \t]*-[ \t]*OIDC_ISSUER=.*)$/m, `$1\n${desired}`);
-
-  if (next === current) {
-    console.log(`OIDC_AUTO_CONSENT_CLIENTS already enabled for ${client.client_id}`);
-    return;
-  }
-
-  writeFileSync(composeFile, next);
-  console.log('docker-compose.yml: OIDC_AUTO_CONSENT_CLIENTS updated, restarting DocPouch');
-  execSync(`docker compose -f "${composeFile}" up -d`, { stdio: 'inherit' });
+  const changed = ensureAutoConsent(client.client_id);
   // Give DocPouch a moment to come back up before any further requests.
-  await new Promise((r) => setTimeout(r, 6000));
+  if (changed) await new Promise((r) => setTimeout(r, 6000));
 }
 
 async function main() {
@@ -304,7 +289,7 @@ async function main() {
   await ensureTdd(token, structureId);
   await ensureTestUsers(token);
   const client = await ensureOidcClient();
-  await ensureAutoConsent(client);
+  await ensureAutoConsentAndWait(client);
 
   console.log('\nDone.');
   if (client?.client_id) {

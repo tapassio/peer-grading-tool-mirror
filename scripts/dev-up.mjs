@@ -46,6 +46,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createConnection } from 'node:net';
 import process from 'node:process';
+import { ensureAutoConsent } from '../docpouch-dev/auto-consent.mjs';
 
 /** Resolve the repo root from this script's location (scripts/dev-up.mjs). */
 const here = dirname(fileURLToPath(import.meta.url));
@@ -300,9 +301,18 @@ function readBackendDotenvClientId() {
 
 async function ensureProvisioned({ docpouchPort }) {
   banner('DocPouch provisioning');
-  if (existsSync(docpouchClientFile) && readBackendDotenvClientId()) {
-    ok(`OIDC client already registered (${readBackendDotenvClientId()})`);
-    return readBackendDotenvClientId();
+  const existingClientId = readBackendDotenvClientId();
+  if (existsSync(docpouchClientFile) && existingClientId) {
+    ok(`OIDC client already registered (${existingClientId})`);
+    // setup-local.mjs is skipped in this case, so apply the (idempotent)
+    // auto-consent step here as well: otherwise a reset/new compose file
+    // would silently bring back DocPouch's consent screen.
+    const changed = ensureAutoConsent(existingClientId, { log: (m) => ok(m) });
+    if (changed) {
+      const ready = await waitForPort(docpouchPort, 'DocPouch', { timeoutMs: 60_000 });
+      if (!ready) throw new Error('DocPouch did not come back after the auto-consent restart');
+    }
+    return existingClientId;
   }
 
   warn('Running setup-local.mjs…');
