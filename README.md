@@ -20,6 +20,15 @@ This project was originally developed by **Nick Soland**
 If you redistribute or build on this code, please retain the copyright
 notice in `LICENSE`.
 
+## Documentation
+
+- [Student guide: peer grading](./docs/student-guide.md) — step-by-step
+  instructions for students filling in the peer grading form.
+- [DocPouch OIDC setup](./docs/toolchain-oidc-setup.md) — how this fork
+  integrates with DocPouch.
+- [Toolchain integration plan](./docs/toolchain-integration-plan.md) —
+  hosting and result publishing.
+
 ## Initial setup
 
 1. First, the .env file must be set up for the backend. For this purpose, `.env.example` can be used as a template. (make sure to properly secure your environment variables when working in a productive environment)
